@@ -3,7 +3,7 @@
 ## Project Overview
 An end-to-end Business Intelligence dashboard built in **Microsoft Power BI** to analyze customer acquisition efficiency, repeat purchase behavior, and category-level retention for Nykaa (June–August 2026).
 
-![Nykaa Dashboard Preview](Nykaa_Dashboard.png)
+
 
 ---
 
